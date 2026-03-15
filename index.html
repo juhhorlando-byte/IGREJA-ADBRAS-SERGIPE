@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="pt-BR" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Igreja Adbrás Sergipe – Areia Branca</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Open+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1e3a5f',
+            secondary: '#82adc',
+            cream: '#faf8f5',
+            darkText: '#2d3748',
+            lightBg: '#f7f5f2'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .font-heading { font-family: 'Playfair Display', serif; }
+    .font-body { font-family: 'Open Sans', sans-serif; }
+    .gradient-header { background: linear-gradient(135deg, #1e3a5f 0%, #2c5282 50%, #1e3a5f 100%); }
+    .card-shadow { box-shadow: 0 4px 20px rgba(30, 58, 95, 0.1); }
+    .gold-border { border-left: 4px solid #1ccbf7; }
+    html, body { height: 100%; }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full bg-cream font-body text-darkText">
+  <div class="w-full min-h-full overflow-auto">
+   <!-- ═══════════════════════════════════════════════════════════════
+         CABEÇALHO - Edite o nome e slogan da igreja aqui
+    ═══════════════════════════════════════════════════════════════ -->
+   <header class="gradient-header text-white py-8 px-4">
+    <div class="max-w-5xl mx-auto text-center">
+     <div class="flex justify-center mb-4">
+      <div class="w-20 h-20 bg-white/10 rounded-full flex items-center justify-center">
+       <i data-lucide="church" class="w-10 h-10 text-secondary"></i>
+      </div>
+     </div>
+     <div class="flex items-center justify-center gap-2 mb-2">
+      <h1 id="church-name" class="font-heading text-3xl md:text-4xl font-bold">Igreja Adbrás Sergipe</h1>
+      <button onclick="habilitarEdicao('church-name')" class="text-white/50 hover:text-white transition" title="Editar Informações"><i data-lucide="pen-line" class="w-5 h-5"></i></button>
+     </div>
+     <p class="text-secondary text-lg font-medium">Areia Branca</p>
+    </div>
+   </header><!-- Menu de Navegação -->
+   <nav class="bg-white sticky top-0 z-50 shadow-md">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap justify-center gap-2 md:gap-4 text-sm">
+     <a href="#inicio" class="px-3 py-2 rounded hover:bg-primary hover:text-white transition">Início</a> <a href="#avisos" class="px-3 py-2 rounded hover:bg-primary hover:text-white transition">Avisos</a> <a href="#cultos" class="px-3 py-2 rounded hover:bg-primary hover:text-white transition">Cultos</a> <a href="#ebd" class="px-3 py-2 rounded hover:bg-primary hover:text-white transition">EBD</a> <a href="#louvores" class="px-3 py-2 rounded hover:bg-primary hover:text-white transition">Louvores</a> <a href="#escala" class="px-3 py-2 rounded hover:bg-primary hover:text-white transition">Escala</a> <a href="#evangelismo" class="px-3 py-2 rounded hover:bg-primary hover:text-white transition">Evangelismo</a> <a href="#pedidos" class="px-3 py-2 rounded hover:bg-primary hover:text-white transition">Pedidos</a>
+    </div>
+   </nav>
+   <main class="max-w-5xl mx-auto px-4 py-8 space-y-10">
+    <!-- ═══════════════════════════════════════════════════════════════
+           SEÇÃO: BEM-VINDO
+           Edite a mensagem de boas-vindas abaixo
+      ═══════════════════════════════════════════════════════════════ -->
+    <section id="inicio" class="bg-white rounded-2xl card-shadow p-6 md:p-8">
+     <h2 class="font-heading text-2xl md:text-3xl text-primary font-bold mb-4 flex items-center gap-3"><i data-lucide="home" class="w-7 h-7 text-secondary"></i> <span id="welcome-title">Bem-vindo à Igreja Adbrás Sergipe – Areia Branca</span></h2>
+     <button onclick="habilitarEdicao('inicio')" class="ml-auto md:ml-2 text-gray-400 hover:text-primary transition" title="Editar Seção">
+      <i data-lucide="pen-line" class="w-5 h-5"></i>
+     </button>
+     </h2>
+     <div class="text-gray-600 leading-relaxed space-y-4">
+      <p>Aqui você pode acompanhar todas as programações da igreja, horários de culto, temas da EBD, escalas da semana, evangelismos e avisos importantes.</p>
+      <p>Nosso objetivo é manter todos os membros informados de forma organizada e acessível.</p>
+      <p class="text-primary font-medium">Para mais informações, fale com os secretários da igreja.</p>
+     </div>
+    </section><!-- ═══════════════════════════════════════════════════════════════
+           SEÇÃO: AVISOS DA IGREJA
+           ⭐ EDITE OS AVISOS ABAIXO - Adicione ou remova itens <li>
+      ═══════════════════════════════════════════════════════════════ -->
+    <section id="Avisos" class="bg-gradient-to-r from-secondary/10 to-secondary/5 rounded-2xl card-shadow p-6 md:p-8 border-l-4 border-secondary">
+     <h2 class="font-heading text-2xl md:text-3xl text-primary font-bold mb-4 flex items-center gap-3"><i data-lucide="megaphone" class="w-7 h-7 text-secondary"></i> Avisos da Igreja</h2>
+     <button onclick="habilitarEdicao('Avisos')" class="ml-auto md:ml-2 text-gray-400 hover:text-primary transition" title="Editar Avisos">
+      <i data-lucide="pen-line" class="w-5 h-5"></i>
+     </button>
+     </h2>
+     <ul class="space-y-3">
+      <!-- ✏️ EDITE OS AVISOS AQUI - Copie e cole <li> para adicionar mais -->
+      <li class="flex items-start gap-3 bg-white p-4 rounded-lg shadow-sm"><i data-lucide="alert-circle" class="w-5 h-5 text-secondary mt-0.5 flex-shrink-0"></i> <span>Congresso de jovens dia 03 de Abril – Participe!</span></li>
+      <li class="flex items-start gap-3 bg-white p-4 rounded-lg shadow-sm"><i data-lucide="alert-circle" class="w-5 h-5 text-secondary mt-0.5 flex-shrink-0"></i> <span>Vigília em breve! – fiquem ligados!</span></li>
+      <li class="flex items-start gap-3 bg-white p-4 rounded-lg shadow-sm"><i data-lucide="alert-circle" class="w-5 h-5 text-secondary mt-0.5 flex-shrink-0"></i> <span>Reunião de obreiros após o culto de domingo</span></li><!-- Adicione mais avisos copiando o bloco <li> acima -->
+     </ul>
+    </section><!-- ═══════════════════════════════════════════════════════════════
+           SEÇÃO: HORÁRIOS DE CULTO
+           ⭐ EDITE OS HORÁRIOS ABAIXO
+      ═══════════════════════════════════════════════════════════════ -->
+    <section id="cultos" class="bg-white rounded-2xl card-shadow p-6 md:p-8">
+     <h2 class="font-heading text-2xl md:text-3xl text-primary font-bold mb-6 flex items-center gap-3"><i data-lucide="calendar" class="w-7 h-7 text-secondary"></i> Horários de Culto</h2>
+     <button onclick="habilitarEdicao('cultos')" class="ml-auto md:ml-2 text-gray-400 hover:text-primary transition" title="Editar Cultos">
+      <i data-lucide="pen-line" class="w-5 h-5"></i>
+     </button>
+     </h2>
+     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+      <!-- ✏️ DOMINGO -->
+      <div class="bg-lightBg p-5 rounded-xl gold-border">
+       <h3 class="font-heading text-lg font-bold text-primary mb-2">🗓️ Domingo</h3>
+       <p class="font-semibold text-secondary">Culto da Família – 18:30</p>
+       <ul class="mt-2 text-sm text-gray-600 space-y-1">
+        <li>• 1º domingo – Culto de Missões</li>
+        <li>• 2º domingo – Santa Ceia</li>
+       </ul>
+      </div><!-- ✏️ SEGUNDA-FEIRA -->
+      <div class="bg-lightBg p-5 rounded-xl gold-border">
+       <h3 class="font-heading text-lg font-bold text-primary mb-2">🗓️ Segunda-feira</h3>
+       <p class="font-semibold text-secondary">Culto no Brás – 19:00</p>
+      </div><!-- ✏️ QUARTA-FEIRA -->
+      <div class="bg-lightBg p-5 rounded-xl gold-border">
+       <h3 class="font-heading text-lg font-bold text-primary mb-2">🗓️ Quarta-feira</h3>
+       <p class="font-semibold text-secondary">Culto de Ensino – 19:30</p>
+      </div><!-- ✏️ QUINTA-FEIRA -->
+      <div class="bg-lightBg p-5 rounded-xl gold-border">
+       <h3 class="font-heading text-lg font-bold text-primary mb-2">🗓️ Quinta-feira</h3>
+       <p class="font-semibold text-secondary">Círculo de Oração – 19:30</p>
+      </div><!-- ✏️ SEXTA-FEIRA -->
+      <div class="bg-lightBg p-5 rounded-xl gold-border">
+       <h3 class="font-heading text-lg font-bold text-primary mb-2">🗓️ Sexta-feira</h3>
+       <p class="font-semibold text-secondary">Sexta-feira Profética – 19:30</p>
+      </div>
+     </div>
+    </section><!-- ═══════════════════════════════════════════════════════════════
+           SEÇÃO: ESCOLA BÍBLICA DOMINICAL (EBD)
+           ⭐ EDITE O TEMA DA SEMANA ABAIXO
+      ═══════════════════════════════════════════════════════════════ -->
+    <section id="ebd" class="bg-primary text-white rounded-2xl card-shadow p-6 md:p-8">
+     <h2 class="font-heading text-2xl md:text-3xl font-bold mb-4 flex items-center gap-3"><i data-lucide="book-open" class="w-7 h-7 text-secondary"></i> Escola Bíblica Dominical (EBD)</h2>
+     <button onclick="habilitarEdicao('ebd')" class="ml-auto md:ml-2 text-white/50 hover:text-white transition" title="Editar EBD">
+      <i data-lucide="pen-line" class="w-5 h-5"></i>
+     </button>
+     </h2>
+     <div class="bg-white/10 rounded-xl p-5 mb-4">
+      <p class="text-secondary font-semibold text-lg">📅 Horário: Domingo das 09:00 às 11:00</p>
+     </div>
+     <div class="bg-secondary/20 rounded-xl p-5">
+      <h3 class="font-heading text-xl font-bold mb-2 text-secondary">📖 Tema da Semana:</h3><!-- ✏️ EDITE O TEMA AQUI -->
+      <p class="text-lg">A importância da fé na caminhada cristã.</p>
+     </div>
+    </section><!-- ═══════════════════════════════════════════════════════════════
+           SEÇÃO: LOUVORES DA SEMANA
+           ⭐ EDITE OS LOUVORES ABAIXO
+      ═══════════════════════════════════════════════════════════════ -->
+    <section id="louvores" class="bg-white rounded-2xl card-shadow p-6 md:p-8">
+     <h2 class="font-heading text-2xl md:text-3xl text-primary font-bold mb-6 flex items-center gap-3"><i data-lucide="music" class="w-7 h-7 text-secondary"></i> Louvores da Semana</h2>
+     <button onclick="habilitarEdicao('louvores')" class="ml-auto md:ml-2 text-gray-400 hover:text-primary transition" title="Editar Louvores">
+      <i data-lucide="pen-line" class="w-5 h-5"></i>
+     </button>
+     </h2>
+     <div class="grid md:grid-cols-3 gap-4">
+      <!-- ✏️ LOUVORES DE DOMINGO -->
+      <div class="bg-lightBg p-5 rounded-xl">
+       <h3 class="font-heading text-lg font-bold text-primary mb-3 flex items-center gap-2"><span class="text-2xl">🎵</span> Domingo</h3>
+       <ul class="space-y-2 text-gray-700">
+        <!-- Edite os louvores abaixo -->
+        <li class="flex items-center gap-2"><i data-lucide="music-2" class="w-4 h-4 text-secondary"></i> Louvor 1</li>
+        <li class="flex items-center gap-2"><i data-lucide="music-2" class="w-4 h-4 text-secondary"></i> Louvor 2</li>
+        <li class="flex items-center gap-2"><i data-lucide="music-2" class="w-4 h-4 text-secondary"></i> Louvor 3</li>
+       </ul>
+      </div><!-- ✏️ LOUVORES DE QUARTA -->
+      <div class="bg-lightBg p-5 rounded-xl">
+       <h3 class="font-heading text-lg font-bold text-primary mb-3 flex items-center gap-2"><span class="text-2xl">🎵</span> Quarta</h3>
+       <ul class="space-y-2 text-gray-700">
+        <!-- Edite os louvores abaixo -->
+        <li class="flex items-center gap-2"><i data-lucide="music-2" class="w-4 h-4 text-secondary"></i> Louvor 1</li>
+        <li class="flex items-center gap-2"><i data-lucide="music-2" class="w-4 h-4 text-secondary"></i> Louvor 2</li>
+       </ul>
+      </div><!-- ✏️ LOUVORES DE SEXTA -->
+      <div class="bg-lightBg p-5 rounded-xl">
+       <h3 class="font-heading text-lg font-bold text-primary mb-3 flex items-center gap-2"><span class="text-2xl">🎵</span> Sexta</h3>
+       <ul class="space-y-2 text-gray-700">
+        <!-- Edite os louvores abaixo -->
+        <li class="flex items-center gap-2"><i data-lucide="music-2" class="w-4 h-4 text-secondary"></i> Louvor 1</li>
+        <li class="flex items-center gap-2"><i data-lucide="music-2" class="w-4 h-4 text-secondary"></i> Louvor 2</li>
+       </ul>
+      </div>
+     </div>
+    </section><!-- ═══════════════════════════════════════════════════════════════
+           SEÇÃO: ESCALA DE MINISTRAÇÃO
+           ⭐ EDITE OS NOMES ABAIXO
+      ═══════════════════════════════════════════════════════════════ -->
+    <section id="escala" class="bg-gradient-to-br from-primary/5 to-secondary/10 rounded-2xl card-shadow p-6 md:p-8">
+     <h2 class="font-heading text-2xl md:text-3xl text-primary font-bold mb-6 flex items-center gap-3"><i data-lucide="users" class="w-7 h-7 text-secondary"></i> Escala de Ministração</h2>
+     <button onclick="habilitarEdicao('escala')" class="ml-auto md:ml-2 text-gray-400 hover:text-primary transition" title="Editar Escala">
+      <i data-lucide="pen-line" class="w-5 h-5"></i>
+     </button>
+     </h2>
+     <div class="grid md:grid-cols-3 gap-4">
+      <!-- ✏️ CANTORES -->
+      <div class="bg-white p-5 rounded-xl shadow-sm">
+       <h3 class="font-heading text-lg font-bold text-primary mb-3 flex items-center gap-2"><i data-lucide="mic" class="w-5 h-5 text-secondary"></i> Cantores</h3>
+       <ul class="space-y-2 text-gray-700">
+        <!-- Edite os nomes abaixo -->
+        <li>• Nome do Cantor 1</li>
+        <li>• Nome do Cantor 2</li>
+        <li>• Nome do Cantor 3</li>
+       </ul>
+      </div><!-- ✏️ PREGADORES -->
+      <div class="bg-white p-5 rounded-xl shadow-sm">
+       <h3 class="font-heading text-lg font-bold text-primary mb-3 flex items-center gap-2"><i data-lucide="book" class="w-5 h-5 text-secondary"></i> Pregadores</h3>
+       <ul class="space-y-2 text-gray-700">
+        <!-- Edite os nomes abaixo -->
+        <li>• Nome do Pregador 1</li>
+        <li>• Nome do Pregador 2</li>
+        <li>• Nome do Pregador 3</li>
+       </ul>
+      </div><!-- ✏️ RESPONSÁVEIS PELA ORAÇÃO -->
+      <div class="bg-white p-5 rounded-xl shadow-sm">
+       <h3 class="font-heading text-lg font-bold text-primary mb-3 flex items-center gap-2"><i data-lucide="heart-handshake" class="w-5 h-5 text-secondary"></i> Oração</h3>
+       <ul class="space-y-2 text-gray-700">
+        <!-- Edite os nomes abaixo -->
+        <li>• Nome 1</li>
+        <li>• Nome 2</li>
+        <li>• Nome 3</li>
+       </ul>
+      </div>
+     </div>
+     <p class="text-center text-sm text-gray-500 mt-4">📝 Escala atualizada semanalmente</p>
+    </section><!-- ═══════════════════════════════════════════════════════════════
+           SEÇÃO: EVANGELISMO E VISITAS
+           ⭐ EDITE AS DATAS ABAIXO
+      ═══════════════════════════════════════════════════════════════ -->
+    <section id="evangelismo" class="bg-white rounded-2xl card-shadow p-6 md:p-8">
+     <h2 class="font-heading text-2xl md:text-3xl text-primary font-bold mb-6 flex items-center gap-3"><i data-lucide="map-pin" class="w-7 h-7 text-secondary"></i> Evangelismo e Visitas</h2>
+     <button onclick="habilitarEdicao('evangelismo')" class="ml-auto md:ml-2 text-gray-400 hover:text-primary transition" title="Editar Evangelismo">
+      <i data-lucide="pen-line" class="w-5 h-5"></i>
+     </button>
+     </h2>
+     <div class="grid md:grid-cols-2 gap-4">
+      <!-- ✏️ EVANGELISMO -->
+      <div class="bg-secondary/10 p-5 rounded-xl gold-border">
+       <h3 class="font-heading text-lg font-bold text-primary mb-2">📍 Evangelismo</h3><!-- Edite a data abaixo -->
+       <p class="text-gray-700">Data: <strong>A definir</strong></p>
+       <p class="text-gray-700">Horário: <strong>A definir</strong></p>
+      </div><!-- ✏️ VISITAS -->
+      <div class="bg-secondary/10 p-5 rounded-xl gold-border">
+       <h3 class="font-heading text-lg font-bold text-primary mb-2">🏠 Visitas</h3><!-- Edite a data abaixo -->
+       <p class="text-gray-700">Data: <strong>A definir</strong></p>
+       <p class="text-gray-700">Horário: <strong>A definir</strong></p>
+      </div>
+     </div>
+    </section><!-- ═══════════════════════════════════════════════════════════════
+           SEÇÃO: PEDIDOS E AJUDA
+           ⭐ EDITE OS LINKS DO GOOGLE FORMS ABAIXO
+      ═══════════════════════════════════════════════════════════════ -->
+    <section id="pedidos" class="bg-primary text-white rounded-2xl card-shadow p-6 md:p-8">
+     <h2 class="font-heading text-2xl md:text-3xl font-bold mb-4 flex items-center gap-3"><i data-lucide="helping-hand" class="w-7 h-7 text-secondary"></i> Pedidos e Ajuda</h2>
+     <p class="mb-6 text-white/90">Se você precisa de ajuda ou oração, clique em uma das opções abaixo:</p>
+     <div class="grid sm:grid-cols-3 gap-4"><button onclick="abrirFormulario('oração')" class="bg-white text-primary p-5 rounded-xl text-center hover:bg-secondary hover:text-white transition group cursor-pointer"> <i data-lucide="heart" class="w-10 h-10 mx-auto mb-3 text-secondary group-hover:text-white"></i> <p class="font-semibold">Pedido de Oração</p></button> <button onclick="abrirFormulario('visita')" class="bg-white text-primary p-5 rounded-xl text-center hover:bg-secondary hover:text-white transition group cursor-pointer"> <i data-lucide="home" class="w-10 h-10 mx-auto mb-3 text-secondary group-hover:text-white"></i> <p class="font-semibold">Solicitação de Visita</p></button> <button onclick="abrirFormulario('cesta')" class="bg-white text-primary p-5 rounded-xl text-center hover:bg-secondary hover:text-white transition group cursor-pointer"> <i data-lucide="package" class="w-10 h-10 mx-auto mb-3 text-secondary group-hover:text-white"></i> <p class="font-semibold">Cesta Alimentícia</p></button>
+     </div>
+     <p class="text-sm text-white/70 mt-4 text-center">📱 Preencha o formulário e envie direto para WhatsApp</p>
+    </section><!-- ═══════════════════════════════════════════════════════════════
+         MODAL DO FORMULÁRIO
+    ═══════════════════════════════════════════════════════════════ -->
+    <div id="modal-fundo" class="hidden fixed inset-0 bg-black/50 z-40" onclick="fecharFormulario()"></div>
+    <div id="modal-formulario" class="hidden fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-white rounded-2xl card-shadow p-6 md:p-8 max-w-md w-full mx-4 z-50 max-h-96 overflow-y-auto">
+     <div class="flex justify-between items-center mb-4">
+      <h3 id="modal-titulo" class="font-heading text-xl md:text-2xl text-primary font-bold"></h3><button onclick="fecharFormulario()" class="text-gray-500 hover:text-gray-700"> <i data-lucide="x" class="w-6 h-6"></i> </button>
+     </div>
+     <form id="formulario-pedido" onsubmit="enviarWhatsApp(event)" class="space-y-4"><!-- Campo: Nome -->
+      <div><label for="form-nome" class="block text-sm font-semibold text-gray-700 mb-1">Nome *</label> <input type="text" id="form-nome" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" placeholder="Seu nome completo">
+      </div><!-- Campo: Telefone -->
+      <div><label for="form-telefone" class="block text-sm font-semibold text-gray-700 mb-1">Telefone *</label> <input type="tel" id="form-telefone" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" placeholder="(79) 9XXXX-XXXX">
+      </div><!-- Campo: Endereço -->
+      <div><label for="form-endereco" class="block text-sm font-semibold text-gray-700 mb-1">Endereço *</label> <input type="text" id="form-endereco" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" placeholder="Rua, número, bairro">
+      </div><!-- Campo: Detalhes (opcional) -->
+      <div><label for="form-detalhes" class="block text-sm font-semibold text-gray-700 mb-1">Detalhes (opcional)</label> <textarea id="form-detalhes" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary" placeholder="Descreva sua solicitação..." rows="3"></textarea>
+      </div><!-- Botões -->
+      <div class="flex gap-3 mt-6"><button type="button" onclick="fecharFormulario()" class="flex-1 px-4 py-2 bg-gray-300 text-gray-700 rounded-lg hover:bg-gray-400 transition font-semibold"> Cancelar </button> <button type="submit" class="flex-1 px-4 py-2 bg-primary text-white rounded-lg hover:bg-secondary transition font-semibold flex items-center justify-center gap-2"> <i data-lucide="send" class="w-4 h-4"></i> Enviar via WhatsApp </button>
+      </div>
+     </form>
+    </div><!-- ═══════════════════════════════════════════════════════════════
+           SEÇÃO: CONTATO
+           ⭐ EDITE AS INFORMAÇÕES DE CONTATO ABAIXO
+      ═══════════════════════════════════════════════════════════════ -->
+    <section id="contato" class="bg-white rounded-2xl card-shadow p-6 md:p-8 text-center">
+     <h2 class="font-heading text-2xl md:text-3xl text-primary font-bold mb-4 flex items-center justify-center gap-3"><i data-lucide="phone" class="w-7 h-7 text-secondary"></i> Contato</h2>
+     <button onclick="habilitarEdicao('contato')" class="absolute right-6 top-6 md:relative md:right-0 md:top-0 md:ml-2 text-gray-400 hover:text-primary transition" title="Editar Contato">
+      <i data-lucide="pen-line" class="w-5 h-5"></i>
+     </button>
+     </h2>
+     <p class="text-gray-600 mb-4">Para mais informações, fale com os secretários da igreja.</p>
+     <div class="bg-lightBg p-5 rounded-xl inline-block">
+      <!-- ✏️ Edite as informações de contato abaixo -->
+      <p class="text-gray-700"><i data-lucide="map-pin" class="w-4 h-4 inline text-secondary"></i> Endereço: Areia Branca, Sergipe</p>
+      <p class="text-gray-700 mt-2"><i data-lucide="phone" class="w-4 h-4 inline text-secondary"></i> Telefone: (79) 99631-5475 </p>
+        <p>Ou</p>
+         <p>Se direcione a nossa secretaria!</p>
+     </div>
+    </section>
+   </main><!-- ═══════════════════════════════════════════════════════════════
+         RODAPÉ
+    ═══════════════════════════════════════════════════════════════ -->
+   <footer class="gradient-header text-white py-8 px-4 text-center mt-10">
+    <div class="max-w-5xl mx-auto">
+     <div class="flex justify-center mb-4">
+      <i data-lucide="church" class="w-8 h-8 text-secondary"></i>
+     </div>
+     <p class="font-heading text-xl font-bold">Igreja Adbrás Sergipe – Areia Branca</p>
+     <p id="footer-message" class="text-secondary mt-2">Que Deus abençoe sua vida.</p>
+     <p class="text-white/60 text-sm mt-4">© 2026 - Todos os direitos reservados</p>
+    </div>
+   </footer>
+  </div>
+  <script>
+    // ═══════════════════════════════════════════════════════════════
+    // FUNÇÕES DO FORMULÁRIO E WHATSAPP
+    // ═══════════════════════════════════════════════════════════════
+    // FUNÇÃO DE EDIÇÃO (ADMIN)
+    // ═══════════════════════════════════════════════════════════════
+    function habilitarEdicao(idElemento) {
+      const senha = prompt("🔒 Digite a senha de administrador para editar:");
+      if (senha === "ADBRAS2026AB") {
+        const elemento = document.getElementById(idElemento);
+        if (elemento) {
+          elemento.contentEditable = "true";
+          elemento.style.outline = "2px dashed #c9a227";
+          elemento.style.outlineOffset = "4px";
+          elemento.focus();
+          alert("✅ Edição habilitada! Clique no texto para alterar as informações.");
+        }
+      } else {
+        alert("❌ Senha incorreta.");
+      }
+    }
+
+    
+    const NUMERO_WHATSAPP = '5579996315475'; // Número sem formatação: 55 + 79 + 99631-5475
+    let tipoSolicitacao = '';
+
+    function abrirFormulario(tipo) {
+      tipoSolicitacao = tipo;
+      const modal = document.getElementById('modal-formulario');
+      const fundo = document.getElementById('modal-fundo');
+      const titulo = document.getElementById('modal-titulo');
+
+      // Definir o título e tipo baseado na solicitação
+      const titulos = {
+        'oração': '🙏 Pedido de Oração',
+        'visita': '🏠 Solicitação de Visita',
+        'cesta': '📦 Cesta Alimentícia'
+      };
+
+      titulo.textContent = titulos[tipo] || 'Formulário';
+      modal.classList.remove('hidden');
+      fundo.classList.remove('hidden');
+
+      // Limpar formulário
+      document.getElementById('formulario-pedido').reset();
+      document.getElementById('form-nome').focus();
+    }
+
+    function fecharFormulario() {
+      const modal = document.getElementById('modal-formulario');
+      const fundo = document.getElementById('modal-fundo');
+      modal.classList.add('hidden');
+      fundo.classList.add('hidden');
+    }
+
+    function enviarWhatsApp(event) {
+      event.preventDefault();
+
+      // Obter os dados do formulário
+      const nome = document.getElementById('form-nome').value.trim();
+      const telefone = document.getElementById('form-telefone').value.trim();
+      const endereco = document.getElementById('form-endereco').value.trim();
+      const detalhes = document.getElementById('form-detalhes').value.trim();
+
+      // Validar campos obrigatórios
+      if (!nome || !telefone || !endereco) {
+        alert('Por favor, preencha todos os campos obrigatórios (Nome, Telefone, Endereço)');
+        return;
+      }
+
+      // Tipos de mensagem
+      const mensagens = {
+        'oração': `🙏 *PEDIDO DE ORAÇÃO*\n\n*Nome:* ${nome}\n*Telefone:* ${telefone}\n*Endereço:* ${endereco}\n${detalhes ? `*Detalhes:* ${detalhes}` : ''}`,
+        'visita': `🏠 *SOLICITAÇÃO DE VISITA*\n\n*Nome:* ${nome}\n*Telefone:* ${telefone}\n*Endereço:* ${endereco}\n${detalhes ? `*Detalhes:* ${detalhes}` : ''}`,
+        'cesta': `📦 *SOLICITAÇÃO - CESTA ALIMENTÍCIA*\n\n*Nome:* ${nome}\n*Telefone:* ${telefone}\n*Endereço:* ${endereco}\n${detalhes ? `*Detalhes:* ${detalhes}` : ''}`
+      };
+
+      const mensagem = mensagens[tipoSolicitacao] || mensagens['oração'];
+
+      // Codificar a mensagem para URL
+      const mensagemCodificada = encodeURIComponent(mensagem);
+
+      // Gerar link do WhatsApp
+      const linkWhatsApp = `https://wa.me/${NUMERO_WHATSAPP}?text=${mensagemCodificada}`;
+
+      // Abrir WhatsApp
+      window.open(linkWhatsApp, '_blank');
+
+      // Fechar modal
+      fecharFormulario();
+    }
+
+    // ═══════════════════════════════════════════════════════════════
+    // CONFIGURAÇÃO DO ELEMENTO SDK (Código anterior)
+    // ═══════════════════════════════════════════════════════════════
+    
+    // Configuração padrão
+    const defaultConfig = {
+      church_name: 'Igreja Adbrás Sergipe',
+      welcome_message: 'Bem-vindo à Igreja Adbrás Sergipe – Areia Branca',
+      footer_message: 'Que Deus abençoe sua vida.',
+      primary_color: '#1e3a5f',
+      secondary_color: '#c9a227',
+      background_color: '#faf8f5',
+      text_color: '#2d3748',
+      font_family: 'Playfair Display',
+      font_size: 16
+    };
+
+    // Função para atualizar a interface
+    async function onConfigChange(config) {
+      const churchNameEl = document.getElementById('church-name');
+      const welcomeTitleEl = document.getElementById('welcome-title');
+      const footerMessageEl = document.getElementById('footer-message');
+
+      if (churchNameEl) churchNameEl.textContent = config.church_name || defaultConfig.church_name;
+      if (welcomeTitleEl) welcomeTitleEl.textContent = config.welcome_message || defaultConfig.welcome_message;
+      if (footerMessageEl) footerMessageEl.textContent = config.footer_message || defaultConfig.footer_message;
+
+      // Aplicar fonte
+      const fontFamily = config.font_family || defaultConfig.font_family;
+      document.querySelectorAll('.font-heading').forEach(el => {
+        el.style.fontFamily = `${fontFamily}, serif`;
+      });
+
+      // Aplicar tamanho da fonte
+      const fontSize = config.font_size || defaultConfig.font_size;
+      document.body.style.fontSize = `${fontSize}px`;
+    }
+
+    // Mapeamento de capacidades
+    function mapToCapabilities(config) {
+      return {
+        recolorables: [
+          {
+            get: () => config.background_color || defaultConfig.background_color,
+            set: (value) => { config.background_color = value; window.elementSdk.setConfig({ background_color: value }); }
+          },
+          {
+            get: () => config.primary_color || defaultConfig.primary_color,
+            set: (value) => { config.primary_color = value; window.elementSdk.setConfig({ primary_color: value }); }
+          },
+          {
+            get: () => config.text_color || defaultConfig.text_color,
+            set: (value) => { config.text_color = value; window.elementSdk.setConfig({ text_color: value }); }
+          },
+          {
+            get: () => config.secondary_color || defaultConfig.secondary_color,
+            set: (value) => { config.secondary_color = value; window.elementSdk.setConfig({ secondary_color: value }); }
+          }
+        ],
+        borderables: [],
+        fontEditable: {
+          get: () => config.font_family || defaultConfig.font_family,
+          set: (value) => { config.font_family = value; window.elementSdk.setConfig({ font_family: value }); }
+        },
+        fontSizeable: {
+          get: () => config.font_size || defaultConfig.font_size,
+          set: (value) => { config.font_size = value; window.elementSdk.setConfig({ font_size: value }); }
+        }
+      };
+    }
+
+    // Mapeamento para o painel de edição
+    function mapToEditPanelValues(config) {
+      return new Map([
+        ['church_name', config.church_name || defaultConfig.church_name],
+        ['welcome_message', config.welcome_message || defaultConfig.welcome_message],
+        ['footer_message', config.footer_message || defaultConfig.footer_message]
+      ]);
+    }
+
+    // Inicializar SDK
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange,
+        mapToCapabilities,
+        mapToEditPanelValues
+      });
+    }
+
+    // Inicializar ícones
+    lucide.createIcons();
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9db5cf9dc488f620',t:'MTc3MzM1MDA5Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
